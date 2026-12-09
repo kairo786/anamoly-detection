@@ -1,0 +1,48 @@
+# Python environments and caches
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private settings and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Original datasets and generated arrays/caches (keep them locally)
+**/UCF-101/
+/rule-based-stastical/data/
+**/pose_cache/
+*.npy
+*.npz
+/rule-based-stastical/statistical/features/
+
+# Generated prediction and inspection media; retain evaluation JSON/CSV
+**/outputs/
+**/inspection/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Training runs; retain the small supplied best_model.pth
+**/saved_models/
+**/runs/
+*.log
+*.partial
+
+# Local archives and reports
+*.zip
+*.rar
+*.tar
+*.tgz
+*.gz
+*.pdf
+!/docs/papers/*.pdf
+/.local-git-history/

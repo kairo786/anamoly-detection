@@ -1,0 +1,64 @@
+{
+    "accuracy": 0.35288126663089786,
+    "macro_f1": 0.37354745388478483,
+    "coverage": 0.6909106365873662,
+    "scored_seconds": 78.55333399999961,
+    "per_class": {
+        "inactive": {
+            "precision": 0.7275132275132264,
+            "recall": 0.2560521415270026,
+            "f1": 0.37878787878787945,
+            "support_seconds": 21.479999999999826
+        },
+        "active": {
+            "precision": 0.44630192502532867,
+            "recall": 0.5773263433813891,
+            "f1": 0.503428571428571,
+            "support_seconds": 30.519999999999783
+        },
+        "walking": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_seconds": 16.120000000000015
+        },
+        "running": {
+            "precision": 1.0,
+            "recall": 0.4408945405179208,
+            "f1": 0.611973365322689,
+            "support_seconds": 10.433333999999983
+        }
+    },
+    "partition": "test",
+    "annotation_status": "provisional manual sampled-frame labels",
+    "warmup_counted": true,
+    "unknown_counted_as_error": true,
+    "no_person_excluded_seconds": 0.0,
+    "mean_video_accuracy": 0.34572005414568396,
+    "videos": [
+        {
+            "video": "active/active-4.mp4",
+            "accuracy": 0.5514874141876421,
+            "coverage": 0.7391304347826082,
+            "scored_seconds": 17.479999999999983
+        },
+        {
+            "video": "inactive/inactive-4.mp4",
+            "accuracy": 0.3904982618771729,
+            "coverage": 0.6674391657010427,
+            "scored_seconds": 34.51999999999963
+        },
+        {
+            "video": "running/running-4.mp4",
+            "accuracy": 0.4408945405179208,
+            "coverage": 0.6932907544223157,
+            "scored_seconds": 10.433333999999983
+        },
+        {
+            "video": "walking/walking-4.mp4",
+            "accuracy": 0.0,
+            "coverage": 0.6873449131513648,
+            "scored_seconds": 16.120000000000015
+        }
+    ]
+}

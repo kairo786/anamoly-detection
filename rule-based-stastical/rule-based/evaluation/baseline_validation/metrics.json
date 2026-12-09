@@ -1,0 +1,64 @@
+{
+    "accuracy": 0.10158703130283449,
+    "macro_f1": 0.10112921669525458,
+    "coverage": 0.2469659658239341,
+    "scored_seconds": 78.55333399999961,
+    "per_class": {
+        "inactive": {
+            "precision": 0.433774834437085,
+            "recall": 0.3659217877094989,
+            "f1": 0.3969696969696975,
+            "support_seconds": 21.479999999999826
+        },
+        "active": {
+            "precision": 0.09375,
+            "recall": 0.003931847968545249,
+            "f1": 0.007547169811320815,
+            "support_seconds": 30.519999999999776
+        },
+        "walking": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_seconds": 16.120000000000015
+        },
+        "running": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_seconds": 10.433333999999983
+        }
+    },
+    "partition": "test",
+    "annotation_status": "provisional manual sampled-frame labels",
+    "warmup_counted": true,
+    "unknown_counted_as_error": true,
+    "no_person_excluded_seconds": 0.0,
+    "mean_video_accuracy": 0.11017690139500574,
+    "videos": [
+        {
+            "video": "active/active-4.mp4",
+            "accuracy": 0.4244851258581225,
+            "coverage": 0.8535469107551484,
+            "scored_seconds": 17.479999999999983
+        },
+        {
+            "video": "inactive/inactive-4.mp4",
+            "accuracy": 0.016222479721900513,
+            "coverage": 0.1297798377752043,
+            "scored_seconds": 34.51999999999963
+        },
+        {
+            "video": "running/running-4.mp4",
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "scored_seconds": 10.433333999999983
+        },
+        {
+            "video": "walking/walking-4.mp4",
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "scored_seconds": 16.120000000000015
+        }
+    ]
+}

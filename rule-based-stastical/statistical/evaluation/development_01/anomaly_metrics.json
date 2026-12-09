@@ -1,0 +1,15 @@
+{
+    "anomalous_activities": [
+        "running"
+    ],
+    "accuracy": 0.47437835928862293,
+    "precision": 0.8186531009429747,
+    "recall": 0.6371273855892771,
+    "f1": 0.7165727453193153,
+    "coverage": 0.519125449407283,
+    "scored_seconds": 258.42835000000014,
+    "anomaly_support_seconds": 61.84006666666642,
+    "unknown_counted_as_error": true,
+    "annotation_status": "provisional manual action labels mapped through the configured policy",
+    "balanced_accuracy": 0.5301551855734964
+}

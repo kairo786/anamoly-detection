@@ -1,0 +1,64 @@
+{
+    "accuracy": 0.29449206233987857,
+    "macro_f1": 0.27441841561833796,
+    "coverage": 0.7964864652763605,
+    "scored_seconds": 78.55333399999958,
+    "per_class": {
+        "inactive": {
+            "precision": 0.38305084745762663,
+            "recall": 0.8417132216014905,
+            "f1": 0.5264997087944085,
+            "support_seconds": 21.479999999999826
+        },
+        "active": {
+            "precision": 0.2645161290322554,
+            "recall": 0.053735255570117664,
+            "f1": 0.0893246187363829,
+            "support_seconds": 30.51999999999978
+        },
+        "walking": {
+            "precision": 0.07700533935771817,
+            "recall": 0.02977667493796526,
+            "f1": 0.04294661369082578,
+            "support_seconds": 16.120000000000015
+        },
+        "running": {
+            "precision": 1.0,
+            "recall": 0.2811501417795437,
+            "f1": 0.4389027212517347,
+            "support_seconds": 10.433333999999984
+        }
+    },
+    "partition": "test",
+    "annotation_status": "provisional manual sampled-frame labels",
+    "warmup_counted": true,
+    "unknown_counted_as_error": true,
+    "no_person_excluded_seconds": 0.0,
+    "mean_video_accuracy": 0.28041525445766224,
+    "videos": [
+        {
+            "video": "active/active-4.mp4",
+            "accuracy": 0.4851258581235688,
+            "coverage": 0.9221967963386727,
+            "scored_seconds": 17.479999999999983
+        },
+        {
+            "video": "inactive/inactive-4.mp4",
+            "accuracy": 0.32560834298957125,
+            "coverage": 0.8215527230590963,
+            "scored_seconds": 34.51999999999963
+        },
+        {
+            "video": "running/running-4.mp4",
+            "accuracy": 0.2811501417795437,
+            "coverage": 0.5335463556839385,
+            "scored_seconds": 10.433333999999984
+        },
+        {
+            "video": "walking/walking-4.mp4",
+            "accuracy": 0.02977667493796526,
+            "coverage": 0.7766749379652605,
+            "scored_seconds": 16.120000000000015
+        }
+    ]
+}

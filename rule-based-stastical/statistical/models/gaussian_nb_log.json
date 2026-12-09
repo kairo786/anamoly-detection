@@ -1,0 +1,1481 @@
+{
+    "classes": [
+        "inactive",
+        "active",
+        "walking",
+        "running"
+    ],
+    "features": [
+        "recent_upper_speed",
+        "upper_excursion",
+        "recent_leg_speed",
+        "knee_angle",
+        "knee_excursion",
+        "foot_image_excursion",
+        "hip_displacement",
+        "arm_angle"
+    ],
+    "means": [
+        [
+            -3.747424579219971,
+            -3.228976486502478,
+            -3.136685855095439,
+            0.8351280173015125,
+            -3.9134841630709665,
+            -2.5006017852902853,
+            -2.6993489473656753,
+            0.7491726539277778
+        ],
+        [
+            -1.1451688763270673,
+            -0.058465946386325664,
+            -2.813285827129915,
+            0.8551294808623738,
+            -3.4877026902113704,
+            -3.107104849612382,
+            -2.4533919421312476,
+            0.8688815684092371
+        ],
+        [
+            -1.4365455984822852,
+            -1.0456559781978203,
+            -0.48506193859221697,
+            0.7989413205102386,
+            -2.044421093796734,
+            0.35918346359323367,
+            0.2974555080302152,
+            0.7912053436793755
+        ],
+        [
+            -0.07871115857803569,
+            -0.25991382739337865,
+            0.5046582369329989,
+            0.4864745767723202,
+            -1.0775678014126775,
+            0.356080445335186,
+            -0.7842848887791289,
+            0.6553133912815423
+        ]
+    ],
+    "variances": [
+        [
+            0.7923631573310846,
+            0.6155029003533694,
+            1.018002845074516,
+            0.0070469491025027566,
+            0.7924264376423007,
+            0.6639601018018726,
+            0.47020407782659107,
+            0.02946299283075409
+        ],
+        [
+            1.1376850256771283,
+            0.7698203699885017,
+            0.4576226001282375,
+            0.0005717059608259203,
+            0.33472623883405983,
+            0.24419635710291715,
+            0.19911182632254937,
+            0.0002634340104932567
+        ],
+        [
+            0.5374746115182072,
+            0.3996142352901506,
+            0.1022531868357499,
+            0.0009126932118143293,
+            0.10399996571348437,
+            0.12253545952165684,
+            0.403526748332482,
+            0.008403468318601498
+        ],
+        [
+            0.2462691357740723,
+            0.17415957027758217,
+            0.24508008407479023,
+            0.00486166375875934,
+            0.11011748644888103,
+            0.11310341023819012,
+            0.19124236117576873,
+            0.0007550334877389359
+        ]
+    ],
+    "variance_floor": 0.01,
+    "class_prior": "uniform",
+    "training_counts": {
+        "inactive": 92,
+        "active": 18,
+        "walking": 37,
+        "running": 73
+    },
+    "transform": "log",
+    "metadata": {
+        "method": "Gaussian Naive Bayes",
+        "training_partition": "development",
+        "feature_extractor_sha256": "5b3b6fd8e2788ed0d26abf27398cd1058b34de35585c4799c800ccee96ea43fd",
+        "features_file": "C:\\anamoly-detection\\rule-based\\statistical\\features\\features.csv",
+        "features_sha256": "a1bfbe099680f917fb649576780858fba81bf90656774cf018a469f48336cd83",
+        "annotations_sha256": "691fb8cb09fc74eb927f61b665de6a651b70eaed1553c294da44797d29ec971b",
+        "split_sha256": "c53cd36dd714492fc7f0699088c351ea9eca6f1830ee6a2660ad1457910bed33",
+        "pose_settings": {
+            "visibility": 0.65,
+            "window_seconds": 3.0,
+            "missing_tolerance_seconds": 0.4
+        },
+        "sample_fps_requested": 12,
+        "max_size": 960,
+        "min_confidence": 0.55,
+        "persistence_seconds": 0.3,
+        "training_sample_interval_seconds": 0.5,
+        "context_must_be_single_manual_label": true,
+        "eligible_development_videos": [
+            "active/active-1.mp4",
+            "active/active-2.mp4",
+            "active/active-3.mp4",
+            "inactive/inactive-1.mp4",
+            "inactive/inactive-2.mp4",
+            "inactive/inactive-3.mp4",
+            "running/running-1.mp4",
+            "running/running-2.mp4",
+            "running/running-3.mp4",
+            "walking/walking-1.mp4",
+            "walking/walking-2.mp4",
+            "walking/walking-3.mp4"
+        ],
+        "contributing_videos": [
+            "active/active-3.mp4",
+            "inactive/inactive-1.mp4",
+            "inactive/inactive-2.mp4",
+            "inactive/inactive-3.mp4",
+            "running/running-1.mp4",
+            "running/running-2.mp4",
+            "running/running-3.mp4",
+            "walking/walking-1.mp4",
+            "walking/walking-2.mp4",
+            "walking/walking-3.mp4"
+        ],
+        "training_samples": [
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 3.52,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 4.08,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 4.64,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 5.2,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 5.76,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 6.32,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 6.88,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 10.24,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 10.8,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 11.36,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 11.92,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 12.48,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 13.04,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 13.6,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 14.16,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 14.72,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 15.28,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 15.84,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 16.4,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 16.96,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 17.52,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 18.08,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 18.64,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 19.2,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 19.76,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 20.32,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 20.88,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 21.44,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 22.0,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 22.56,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 23.12,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 23.68,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 24.24,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 24.8,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 28.0,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 28.56,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 29.12,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 29.68,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 30.24,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 30.8,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 31.36,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 31.92,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 32.48,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 33.04,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 33.6,
+                "label": "active",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 53.52,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 54.08,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "active/active-3.mp4",
+                "time_seconds": 54.64,
+                "label": "inactive",
+                "source_group": "indoor_yoga"
+            },
+            {
+                "video": "inactive/inactive-1.mp4",
+                "time_seconds": 3.04,
+                "label": "inactive",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "inactive/inactive-1.mp4",
+                "time_seconds": 3.6,
+                "label": "inactive",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "inactive/inactive-1.mp4",
+                "time_seconds": 8.8,
+                "label": "inactive",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "inactive/inactive-1.mp4",
+                "time_seconds": 9.36,
+                "label": "inactive",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "inactive/inactive-1.mp4",
+                "time_seconds": 9.92,
+                "label": "inactive",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "inactive/inactive-1.mp4",
+                "time_seconds": 10.48,
+                "label": "inactive",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 3.003,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 3.5369,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 4.0707,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 4.6046,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 5.1385,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 5.6723,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 6.2062,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 6.7401,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 7.2739,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 7.8078,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 8.3417,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 8.8755,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 9.4094,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 9.9433,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 10.4771,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 11.011,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 11.5449,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 12.0787,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 12.6126,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 13.1465,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 13.6803,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 14.2142,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 14.7481,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 15.2819,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 15.8158,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 16.3497,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 16.8835,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 17.4174,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-2.mp4",
+                "time_seconds": 17.9513,
+                "label": "inactive",
+                "source_group": "beach_front_man"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 3.0,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 3.5333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 4.0667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 4.6,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 5.1333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 5.6667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 6.2,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 6.7333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 7.2667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 7.8,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 8.3333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 8.8667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 9.4,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 9.9333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 10.4667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 11.0,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 11.5333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 12.0667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 12.6,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 13.1333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 13.6667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 14.2,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 14.7333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 15.2667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 15.8,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 16.3333,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "inactive/inactive-3.mp4",
+                "time_seconds": 16.8667,
+                "label": "inactive",
+                "source_group": "beach_hat_person"
+            },
+            {
+                "video": "running/running-1.mp4",
+                "time_seconds": 4.0,
+                "label": "running",
+                "source_group": "path_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 3.04,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 3.6,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 4.16,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 4.72,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 5.28,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 5.84,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 6.4,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 6.96,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 7.52,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 8.08,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 8.64,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 9.2,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 9.76,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 10.32,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 10.88,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 11.44,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 12.0,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 12.56,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 13.12,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 13.68,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 14.24,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 14.8,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 15.36,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 15.92,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 16.48,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 17.04,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 17.6,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 18.16,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 18.72,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-2.mp4",
+                "time_seconds": 19.28,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 3.04,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 3.6,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 4.16,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 4.72,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 5.28,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 5.84,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 6.4,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 6.96,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 7.52,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 8.08,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 8.64,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 9.2,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 9.76,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 10.32,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 10.88,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 11.44,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 12.0,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 12.56,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 13.12,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 13.68,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 14.24,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 14.8,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 15.36,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 15.92,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 16.48,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 17.04,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 17.6,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 18.16,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 18.72,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 19.28,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 19.84,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 20.4,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 20.96,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 21.52,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 22.08,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 22.64,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 23.2,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 23.76,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "running/running-3.mp4",
+                "time_seconds": 24.32,
+                "label": "running",
+                "source_group": "beach_red_runner"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 3.04,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 3.6,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 4.16,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 4.72,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 5.28,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 5.84,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 6.4,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 6.96,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 7.52,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 8.08,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 8.64,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 9.2,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 9.76,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 10.32,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 10.88,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 11.44,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 12.0,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 12.56,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 13.12,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 13.68,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 14.24,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 14.8,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-1.mp4",
+                "time_seconds": 15.36,
+                "label": "walking",
+                "source_group": "beach_side_person"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 3.003,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 3.5035,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 4.004,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 4.5045,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 5.005,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 5.5055,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 6.006,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 6.5065,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 7.007,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 7.5075,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 8.008,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 8.5085,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 9.009,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-2.mp4",
+                "time_seconds": 9.5095,
+                "label": "walking",
+                "source_group": "city_walking"
+            },
+            {
+                "video": "walking/walking-3.mp4",
+                "time_seconds": 3.003,
+                "label": "running",
+                "source_group": "front_jogger"
+            },
+            {
+                "video": "walking/walking-3.mp4",
+                "time_seconds": 3.5035,
+                "label": "running",
+                "source_group": "front_jogger"
+            },
+            {
+                "video": "walking/walking-3.mp4",
+                "time_seconds": 4.004,
+                "label": "running",
+                "source_group": "front_jogger"
+            }
+        ],
+        "annotation_status": "provisional manual labels from sampled original frames",
+        "posterior_status": "relative Gaussian NB scores; not calibrated probabilities"
+    }
+}

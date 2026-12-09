@@ -1,0 +1,42 @@
+video,start_seconds,end_seconds,label,notes
+active/active-1.mp4,0,58.7,active,Visible dancing and swaying; feet cropped; model abstentions must count as errors
+active/active-2.mp4,0,1.3,active,First knee lift and hand movement
+active/active-2.mp4,1.3,3.2,inactive,Static knee hold
+active/active-2.mp4,3.2,5.2,active,Lowering and second knee lift
+active/active-2.mp4,5.2,7.5,inactive,Static knee hold
+active/active-2.mp4,7.5,9.1,active,Lowering knee and arms
+active/active-2.mp4,9.1,10.2,inactive,Standing still
+active/active-3.mp4,0,0.5,inactive,Initial standing pose
+active/active-3.mp4,0.5,7.2,active,Raising and lowering hands
+active/active-3.mp4,7.2,25,inactive,Static prayer pose
+active/active-3.mp4,25,34,active,Raising arms and bending forward
+active/active-3.mp4,34,48.5,inactive,Static forward fold
+active/active-3.mp4,48.5,50.5,active,Returning to standing
+active/active-3.mp4,50.5,54.76,inactive,Standing still
+active/active-4.mp4,0,1.5,active,Bringing palms together overhead
+active/active-4.mp4,1.5,4,inactive,Static tree pose
+active/active-4.mp4,4,11.5,active,Slow sideways bend
+active/active-4.mp4,11.5,17.48,inactive,Static side bend hold
+inactive/inactive-1.mp4,0,4,inactive,Standing still
+inactive/inactive-1.mp4,4,5.8,active,Brief knee bend and weight shift
+inactive/inactive-1.mp4,5.8,10.72,inactive,Standing still
+inactive/inactive-2.mp4,0,18.3183,inactive,Standing in waves; minor balance adjustments
+inactive/inactive-3.mp4,0,17.2,inactive,Standing in water; minor head turn ignored
+inactive/inactive-4.mp4,0,4,inactive,Standing with minor head motion
+inactive/inactive-4.mp4,4,7,active,Moving hands and map
+inactive/inactive-4.mp4,7,9,inactive,Holding map
+inactive/inactive-4.mp4,9,17,active,Bringing bottle up and turning in place
+inactive/inactive-4.mp4,17,21,inactive,Looking down at held map
+inactive/inactive-4.mp4,21,29,active,Turning and repositioning arms
+inactive/inactive-4.mp4,29,32,inactive,Holding bottle at mouth
+inactive/inactive-4.mp4,32,34.52,active,Turning toward camera and lowering arm
+running/running-1.mp4,0,4.6,running,Runner approaches and exits; distant and partial frames remain scored
+running/running-1.mp4,4.6,6.766667,no_person,Runner has exited
+running/running-2.mp4,0,19.36,running,Repeated running stride; camera tracking and playback speed need caution
+running/running-3.mp4,0,24.68,running,Same subject and scene as running-2; grouped in development
+running/running-4.mp4,0,10.433334,running,Running past camera; some frames cropped; all still scored
+walking/walking-1.mp4,0,16.68,walking,Walking across beach
+walking/walking-2.mp4,0,10.01,walking,Walking away on city pavement
+walking/walking-3.mp4,0,13.2,running,Visible jogging approach; later lower body cropped; filename is misleading
+walking/walking-3.mp4,13.2,14.806459,no_person,Person exits leaving background
+walking/walking-4.mp4,0,16.12,walking,Walking away; increasingly distant person remains scored

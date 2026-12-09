@@ -1,0 +1,23 @@
+{
+    "criterion": "highest development duration-weighted accuracy among two fixed transforms",
+    "selected_model": "C:\\anamoly-detection\\rule-based\\statistical\\models\\gaussian_nb_log.json",
+    "selected_model_sha256": "ce1f7b1f5eb8d00468d6792083e881718e1bee3298b97f1560940b4206703db9",
+    "candidates": [
+        {
+            "model": "C:\\anamoly-detection\\rule-based\\statistical\\models\\gaussian_nb.json",
+            "model_sha256": "2d2677df1488ed655f8110b3d8dc817045245d47ed405dfea75bffdaff8d488e",
+            "development_accuracy": 0.42730148091982184,
+            "development_macro_f1": 0.5927797605921593
+        },
+        {
+            "model": "C:\\anamoly-detection\\rule-based\\statistical\\models\\gaussian_nb_log.json",
+            "model_sha256": "ce1f7b1f5eb8d00468d6792083e881718e1bee3298b97f1560940b4206703db9",
+            "development_accuracy": 0.5009772857092989,
+            "development_macro_f1": 0.6481121409417658
+        }
+    ],
+    "reserved_validation_used_for_selection": false,
+    "confidence_threshold": 0.55,
+    "persistence_seconds": 0.3,
+    "variance_floor": 0.01
+}

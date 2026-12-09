@@ -1,0 +1,17 @@
+video,split,source_group
+active/active-1.mp4,development,beach_dance
+active/active-2.mp4,development,corridor_stretch
+active/active-3.mp4,development,indoor_yoga
+active/active-4.mp4,test,wall_yoga
+inactive/inactive-1.mp4,development,beach_side_person
+inactive/inactive-2.mp4,development,beach_front_man
+inactive/inactive-3.mp4,development,beach_hat_person
+inactive/inactive-4.mp4,test,backpack_person
+walking/walking-1.mp4,development,beach_side_person
+walking/walking-2.mp4,development,city_walking
+walking/walking-3.mp4,development,front_jogger
+walking/walking-4.mp4,test,tree_path_person
+running/running-1.mp4,development,path_runner
+running/running-2.mp4,development,beach_red_runner
+running/running-3.mp4,development,beach_red_runner
+running/running-4.mp4,test,city_red_runner
