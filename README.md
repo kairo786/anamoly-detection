@@ -116,6 +116,12 @@ These are not directly comparable across all three methods: datasets, classes, a
 
 With Running as the statistical method's only anomaly, recorded binary accuracy is 76.3%, recall 28.1%, and F1 43.9%. An always-normal baseline reaches 86.7% on those intervals. Activity accuracy and binary anomaly accuracy must be reported separately. Four-activity labels are provisional and the reserved originals were inspected during earlier exploration.
 
+## Presentation
+
+[Download the 20-slide project presentation (.pptx)](docs/presentation/Video_Anomaly_Detection_EC4102.pptx)
+
+Includes the three implemented approaches, the proposed Decoder extension, report diagrams, output examples, measured results, simple English speaker notes, and clickable GitHub links.
+
 ## Project Reports and References
 
 - [Transformer motion-pattern analysis report](docs/papers/transformer-motion-pattern-analysis-report.pdf)
